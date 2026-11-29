@@ -1,12 +1,12 @@
 {
   "city": "Stockholm",
-  "generatedAt": "2026-11-29T01:52:39.399Z",
+  "generatedAt": "2026-11-29T11:32:44.009Z",
   "forecasts": [
     {
       "label": "Today",
       "date": "Sun 29 Nov",
       "temperature": 2,
-      "description": "overcast clouds",
+      "description": "broken clouds",
       "icon": "04d"
     },
     {
