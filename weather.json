@@ -1,27 +1,27 @@
 {
   "city": "Stockholm",
-  "generatedAt": "2026-11-30T12:58:23.120Z",
+  "generatedAt": "2026-12-01T05:32:04.511Z",
   "forecasts": [
     {
       "label": "Today",
-      "date": "Mon 30 Nov",
-      "temperature": 2,
-      "description": "broken clouds",
-      "icon": "04n"
+      "date": "Tue 1 Dec",
+      "temperature": 3,
+      "description": "light rain",
+      "icon": "10d"
     },
     {
       "label": "Tomorrow",
-      "date": "Tue 1 Dec",
-      "temperature": 3,
-      "description": "overcast clouds",
-      "icon": "04d"
+      "date": "Wed 2 Dec",
+      "temperature": 4,
+      "description": "light rain",
+      "icon": "10d"
     },
     {
       "label": "Day after",
-      "date": "Wed 2 Dec",
-      "temperature": 5,
-      "description": "light rain",
-      "icon": "10d"
+      "date": "Thu 3 Dec",
+      "temperature": 2,
+      "description": "clear sky",
+      "icon": "01d"
     }
   ]
 }
