@@ -1,27 +1,27 @@
 {
   "city": "Stockholm",
-  "generatedAt": "2026-12-05T17:45:29.523Z",
+  "generatedAt": "2026-12-05T23:50:59.761Z",
   "forecasts": [
     {
       "label": "Today",
-      "date": "Sat 5 Dec",
-      "temperature": 6,
-      "description": "overcast clouds",
-      "icon": "04n"
-    },
-    {
-      "label": "Tomorrow",
       "date": "Sun 6 Dec",
       "temperature": 5,
       "description": "clear sky",
       "icon": "01d"
     },
     {
-      "label": "Day after",
+      "label": "Tomorrow",
       "date": "Mon 7 Dec",
       "temperature": 2,
-      "description": "broken clouds",
+      "description": "overcast clouds",
       "icon": "04d"
+    },
+    {
+      "label": "Day after",
+      "date": "Tue 8 Dec",
+      "temperature": 2,
+      "description": "clear sky",
+      "icon": "01d"
     }
   ]
 }
