@@ -1,13 +1,13 @@
 {
   "city": "Stockholm",
-  "generatedAt": "2026-12-16T08:22:19.669Z",
+  "generatedAt": "2026-12-16T19:17:38.539Z",
   "forecasts": [
     {
       "label": "Today",
       "date": "Wed 16 Dec",
-      "temperature": 4,
-      "description": "light rain",
-      "icon": "10d"
+      "temperature": 6,
+      "description": "scattered clouds",
+      "icon": "03n"
     },
     {
       "label": "Tomorrow",
@@ -19,7 +19,7 @@
     {
       "label": "Day after",
       "date": "Fri 18 Dec",
-      "temperature": 2,
+      "temperature": 3,
       "description": "overcast clouds",
       "icon": "04d"
     }
