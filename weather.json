@@ -1,6 +1,6 @@
 {
   "city": "Stockholm",
-  "generatedAt": "2026-12-19T23:43:44.139Z",
+  "generatedAt": "2026-12-20T03:47:27.277Z",
   "forecasts": [
     {
       "label": "Today",
@@ -12,8 +12,8 @@
     {
       "label": "Tomorrow",
       "date": "Mon 21 Dec",
-      "temperature": 4,
-      "description": "light rain",
+      "temperature": 3,
+      "description": "moderate rain",
       "icon": "10d"
     },
     {
