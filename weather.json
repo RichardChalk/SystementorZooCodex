@@ -1,13 +1,13 @@
 {
   "city": "Stockholm",
-  "generatedAt": "2026-12-29T06:01:21.579Z",
+  "generatedAt": "2026-12-29T16:57:23.234Z",
   "forecasts": [
     {
       "label": "Today",
       "date": "Tue 29 Dec",
-      "temperature": 3,
-      "description": "few clouds",
-      "icon": "02d"
+      "temperature": 2,
+      "description": "clear sky",
+      "icon": "01n"
     },
     {
       "label": "Tomorrow",
@@ -20,8 +20,8 @@
       "label": "Day after",
       "date": "Thu 31 Dec",
       "temperature": 3,
-      "description": "overcast clouds",
-      "icon": "04d"
+      "description": "light rain",
+      "icon": "10d"
     }
   ]
 }
