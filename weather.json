@@ -1,6 +1,6 @@
 {
   "city": "Stockholm",
-  "generatedAt": "2026-12-29T23:07:28.356Z",
+  "generatedAt": "2026-12-30T05:04:40.756Z",
   "forecasts": [
     {
       "label": "Today",
@@ -19,7 +19,7 @@
     {
       "label": "Day after",
       "date": "Fri 1 Jan",
-      "temperature": 1,
+      "temperature": 2,
       "description": "overcast clouds",
       "icon": "04d"
     }
