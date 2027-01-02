@@ -1,6 +1,6 @@
 {
   "city": "Stockholm",
-  "generatedAt": "2027-01-02T13:04:07.846Z",
+  "generatedAt": "2027-01-02T19:52:41.903Z",
   "forecasts": [
     {
       "label": "Today",
@@ -19,9 +19,9 @@
     {
       "label": "Day after",
       "date": "Mon 4 Jan",
-      "temperature": -3,
-      "description": "scattered clouds",
-      "icon": "03d"
+      "temperature": -4,
+      "description": "overcast clouds",
+      "icon": "04d"
     }
   ]
 }
